@@ -203,6 +203,14 @@ if (!reduced) {
 
 initSnap(reduced);
 
+// CR7: "working hard" leaps like his header jump, then lands
+if (!reduced) {
+  gsap.timeline({ scrollTrigger: { trigger: '#cr7', start: 'top 70%', toggleActions: 'play none none reverse' } })
+    .from('.cr7__q', { opacity: 0, y: 30, duration: 0.6, ease: 'power3.out' })
+    .to('.cr7__jump', { y: '-0.45em', scaleY: 1.06, duration: 0.32, ease: 'power2.out' }, 0.5)
+    .to('.cr7__jump', { y: 0, scaleY: 1, duration: 0.7, ease: 'bounce.out' });
+}
+
 /* ---------------- race quote: lies sprint past, the truth arrives slowly and stays ---------------- */
 if (!reduced) {
   const tl = gsap.timeline({ scrollTrigger: { trigger: '#race', start: 'top 70%', toggleActions: 'play none none reverse' } });
